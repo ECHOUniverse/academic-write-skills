@@ -1,5 +1,7 @@
 # 材料学研究写作 Skills 集合
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 本目录包含针对材料学研究（特别是高熵合金、催化剂等领域）优化的 Claude Skills，帮助研究人员提升论文写作效率和质量。
 
 ## 原项目说明
@@ -233,4 +235,4 @@ skills/
 
 ## 许可
 
-与原项目保持一致。
+[MITNC-1.0](LICENSE)
